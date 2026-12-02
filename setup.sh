@@ -212,7 +212,7 @@ add_bhttp_ports() {
     echo -e "${CYAN}=== CONFIGURAR PUERTOS DE ESCUCHA BHTTP ===${NC}"
     echo -e "Puertos actualmente guardados: ${BOLD}$(get_bhttp_ports)${NC}"
     echo ""
-    read -p "Ingresa los puertos BHTTP separados por espacio (ejemplo: 53 80 90 443 7080 7443 8080 8082 8880): " ports
+    read -p "Ingresa los puertos BHTTP separados por espacio (ejemplo: 53 80 90 443 7080 8080 8082 8880): " ports
 
     if [[ -z "$ports" ]]; then
         echo -e "${YELLOW}⚠️ No ingresaste ningún puerto. Conservando configuración actual.${NC}"
